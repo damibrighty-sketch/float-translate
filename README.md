@@ -24,7 +24,7 @@ Or open the project in Android Studio and build from there.
 
 ## License
 
-To be confirmed (MIT or Apache 2.0) — see LICENSE when added.
+MIT — see [LICENSE](LICENSE).
 
 ## Author
 
