@@ -1,0 +1,7 @@
+Float Translate lets you translate text anywhere on your phone.
+
+• Floating bubble — tap the bubble over any app, type or paste text, and get the translation instantly.
+• Select-text translation — select text in any app, tap "Float Translate" in the toolbar, and a popup shows the translation right there.
+• 133 languages, with automatic detection of the language you're translating from.
+
+Translations use Google Translate's free web endpoint — no API key, no account, no ads, no tracking, and no data collected. The app is free and open source.

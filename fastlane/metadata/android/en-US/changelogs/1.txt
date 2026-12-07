@@ -1,0 +1,1 @@
+First public release: floating bubble translator and select-text translation in 133 languages.
